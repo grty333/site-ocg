@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой сайт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo">МойСайт</a>
+      <nav class="nav">
+        <a href="#about">Обо мне</a>
+        <a href="#services">Услуги</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Привет, я — разработчик</h1>
+      <p>Создаю современные сайты и веб-приложения</p>
+      <a href="#contact" class="btn">Связаться</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Обо мне</h2>
+      <p>Краткий рассказ о себе, опыте и навыках.</p>
+    </div>
+  </section>
+
+  <section id="services" class="section section-gray">
+    <div class="container">
+      <h2>Услуги</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Веб-разработка</h3>
+          <p>Сайты под ключ на современных технологиях.</p>
+        </div>
+        <div class="card">
+          <h3>Вёрстка</h3>
+          <p>Адаптивная вёрстка по макету.</p>
+        </div>
+        <div class="card">
+          <h3>Консультации</h3>
+          <p>Помогу с выбором стека и архитектурой.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Контакты</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Сообщение" rows="5" required></textarea>
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+      <p id="formMsg"></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 МойСайт. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
